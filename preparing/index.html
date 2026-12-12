@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Preparing the Ground</title>
+<meta name="claude:search" content="A study guide for Sufi initiation candidates built around an interactive mandala of fourteen topics. Click a topic to open its practices, reflections, and readings; further sections hold teaching interview videos, a glossary of Arabic, Persian, Hindi, and Sanskrit terms, an index of teachers, and a printable PDF. Jewel-toned buttons sit on cream panels framed by a geometric pattern."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500;600&display=swap"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
+<style>*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+html{background:#FAF9F7 url(images/background-tile.png) repeat fixed;background-size:289px 396px}
+body{background:transparent}
+:root{--pnl-sheer:linear-gradient(rgba(250,249,247,0.86),rgba(250,249,247,0.86)) padding-box, url(images/background-tile.png) 0 0/289px 396px repeat fixed padding-box, #CABBA7 url(images/border-tile.png) 0 0/289px 396px repeat fixed border-box}
+:root{--mandala-bg:#B09D82 url(images/mandala-tile.png) 0 0/289px 396px repeat fixed}
+:root{--pnl-bg:linear-gradient(#FAF9F7,#FAF9F7) padding-box, #CABBA7 url(images/border-tile.png) 0 0/289px 396px repeat fixed border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+#root{min-height:100%}
+.rt{font-family:'Cormorant Garamond',Georgia,serif;font-size:15.5pt;line-height:1.65;color:#1C0A00;overflow-wrap:anywhere}
+.rt p{margin:0 0 .7em}
+.rt p:last-child{margin-bottom:0}
+.rt b{font-weight:600}
+.rt a{color:#1E4FA3;text-decoration:underline;text-decoration-color:rgba(30,79,163,.45);text-underline-offset:3px}
+.rt a:hover{text-decoration-color:#1E4FA3}
+.rt sup a.fnlink{text-decoration:none;font-weight:700;padding:0 2px;border-bottom:1px solid rgba(30,79,163,.5)}
+.rt sup{font-family:'Inter',sans-serif;font-size:.6em;line-height:0;vertical-align:.8em;margin-left:1px}
+.rt h4{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:17.5pt;margin:1.2em 0 .5em}
+.rt .li1,.rt .li2,.rt .li3{position:relative}
+.rt .li1{padding-left:1.4em}.rt .li1::before{content:"•";position:absolute;left:.3em}
+.rt .li2{padding-left:1.6em}.rt .li2::before{content:"◦";position:absolute;left:.4em}
+.rt .li3{padding-left:3em}.rt .li3::before{content:"▪";position:absolute;left:1.9em;font-size:.8em;top:.1em}
+.rt.refl>p:first-child{font-style:italic}
+.rt.intro{font-style:italic}
+button:focus-visible,a:focus-visible,g[role=button]:focus-visible path{outline:2px solid #0D2614;outline-offset:2px}
+.topic-panel .rt{color:#0A0500}
+@media (max-width:600px){.rt .li2{padding-left:1.1em}.rt .li2::before{left:.1em}.rt .li3{padding-left:1.9em}.rt .li3::before{left:.9em}}
+@media (prefers-reduced-motion: reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div id="loading" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;text-align:center;padding:80px 20px;color:#5A3A0A">Preparing the Ground…</div>
+<script>
+/* Loads the editable content in data/ and the page code in app.jsx, then starts the page.
+   If a data file has a typo (a missing comma or quote), the message names the file. */
+(async function(){
+  const getJSON=async p=>{const r=await fetch(p,{cache:"no-cache"});if(!r.ok)throw new Error(p+" could not be found ("+r.status+")");const t=await r.text();try{return JSON.parse(t);}catch(e){throw new Error(p+" has a formatting error: "+e.message);}};
+  try{
+    const nums=Array.from({length:14},(_,i)=>String(i+1).padStart(2,"0"));
+    const [mods,front,back,phoh,glossary,names,interviews,src]=await Promise.all([
+      Promise.all(nums.map(n=>getJSON("data/topics/"+n+".json"))),
+      getJSON("data/intro.json"),getJSON("data/additional.json"),getJSON("data/physicians-of-the-heart.json"),
+      getJSON("data/glossary.json"),getJSON("data/teachers.json"),getJSON("data/interviews.json"),
+      fetch("app.jsx",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("app.jsx could not be found");return r.text();})
+    ]);
+    window.PTG={data:{mods,front,back,phoh},glossary,names,interviews};
+    const code=Babel.transform(src,{presets:["react"]}).code;
+    document.getElementById("loading").remove();
+    const s=document.createElement("script");s.textContent=code;document.body.appendChild(s);
+  }catch(e){
+    const box=document.getElementById("loading");
+    box.style.fontFamily="system-ui,sans-serif";box.style.fontSize="16px";
+    box.textContent="The page couldn't load. "+e.message+(location.protocol==="file:"?" (Open the site through Netlify; it can't load from a file on your computer.)":"");
+  }
+})();
+</script>
+</body>
+</html>

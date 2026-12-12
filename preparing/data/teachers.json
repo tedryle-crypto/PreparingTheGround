@@ -1,0 +1,988 @@
+[
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Hazrat Inayat Khan",
+    "d": "Pir-o-Murshid; Indian musician and Sufi master (1882–1927) who brought the Sufi Message to the West.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Welcome",
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        0,
+        1
+      ],
+      "2": [
+        "x",
+        7,
+        8
+      ],
+      "3": [
+        "p",
+        0,
+        1
+      ],
+      "4": [
+        "r",
+        0,
+        1
+      ],
+      "5": [
+        "r",
+        9,
+        10
+      ],
+      "6": [
+        "p",
+        2,
+        3
+      ],
+      "7": [
+        "x",
+        13,
+        14
+      ],
+      "8": [
+        "p",
+        0,
+        1
+      ],
+      "9": [
+        "x",
+        12,
+        13
+      ],
+      "10": [
+        "r",
+        2,
+        3
+      ],
+      "11": [
+        "r",
+        1,
+        2
+      ],
+      "12": [
+        "p",
+        1,
+        2
+      ],
+      "14": [
+        "x",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Murshid Samuel L. Lewis",
+    "d": "Sufi Ahmed Murad Chishti, “Murshid SAM” (1896–1971); disciple of Hazrat Inayat Khan and founder of the Sufi Ruhaniat.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        2,
+        3
+      ],
+      "2": [
+        "p",
+        4,
+        5
+      ],
+      "3": [
+        "p",
+        2,
+        3
+      ],
+      "4": [
+        "r",
+        0,
+        1
+      ],
+      "5": [
+        "r",
+        4,
+        5
+      ],
+      "6": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "r",
+        0,
+        1
+      ],
+      "8": [
+        "p",
+        4,
+        5
+      ],
+      "9": [
+        "p",
+        0,
+        1
+      ],
+      "10": [
+        "p",
+        15,
+        15
+      ],
+      "11": [
+        "r",
+        1,
+        2
+      ],
+      "13": [
+        "p",
+        1,
+        2
+      ],
+      "14": [
+        "r",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Pir Moineddin Jablonski",
+    "d": "Murshid SAM’s successor as Pir of the Sufi Ruhaniat.",
+    "tp": [
+      10
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Pir Shabda Kahn",
+    "d": "Pir of the Sufi Ruhaniat International; author of the welcome letter.",
+    "tp": [],
+    "o": [
+      "Welcome",
+      "Guidance",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Murshida Rabia Martin",
+    "d": "Hazrat Inayat Khan’s first murshida in the West, and an early teacher of Murshid SAM.",
+    "tp": [
+      8
+    ],
+    "o": [
+      "Introduction",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "8": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Murshid Wali Ali Meyer",
+    "d": "Senior Ruhaniat teacher; author of the Self-Assessment Tool.",
+    "tp": [],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Murshida Khadija Goforth",
+    "d": "Ruhaniat teacher; chaired the process that produced the Ethics Agreements.",
+    "tp": [],
+    "o": [
+      "Ethics Agreements"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Inayati & Ruhaniat lineage",
+    "t": "Pir Dewwal Shareef",
+    "d": "Chishti Pir in Pakistan who guided Murshid SAM to use the name Islamia Ruhaniat Society.",
+    "tp": [],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Hazrat Khwaja Moinuddin Chishti",
+    "d": "Founder of the Chishti order in India (12th–13th century), known as Gharib Nawaz.",
+    "tp": [
+      13
+    ],
+    "o": [
+      "Guidance",
+      "Ethics Agreements"
+    ],
+    "loc": {
+      "13": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Jalaluddin Rumi",
+    "d": "Mawlana; Persian Sufi poet of the Masnavi (1207–1273).",
+    "tp": [
+      1,
+      4,
+      6,
+      8,
+      9
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "4": [
+        "x",
+        14,
+        15
+      ],
+      "6": [
+        "p",
+        3,
+        4
+      ],
+      "8": [
+        "p",
+        4,
+        5
+      ],
+      "9": [
+        "x",
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Shams Tabrizi",
+    "d": "Rumi’s spiritual companion and teacher.",
+    "tp": [
+      8
+    ],
+    "o": [],
+    "loc": {
+      "8": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Hafiz",
+    "d": "Persian Sufi poet of Shiraz (14th century).",
+    "tp": [
+      6,
+      8
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        4,
+        5
+      ],
+      "8": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Saadi",
+    "d": "Persian Sufi poet of Shiraz (13th century).",
+    "tp": [
+      8
+    ],
+    "o": [],
+    "loc": {
+      "8": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Junayd al-Baghdadi",
+    "d": "Early Sufi master of Baghdad (d. 910), a teacher of sobriety and the return to God.",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "r",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Al-Muhasibi",
+    "d": "Early Sufi of Baghdad (d. 857), known for daily self-examination (Muhasabah).",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        4,
+        4
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Al-Hujwiri",
+    "d": "Persian Sufi (11th century), author of the Kashf al-Mahjub.",
+    "tp": [
+      13
+    ],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {
+      "13": [
+        "x",
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Imam al-Ghazali",
+    "d": "Theologian and Sufi (1058–1111).",
+    "tp": [
+      13
+    ],
+    "o": [
+      "Guidance",
+      "Residing Together"
+    ],
+    "loc": {
+      "13": [
+        "x",
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Ibn Arabi",
+    "d": "Andalusian Sufi master and metaphysician (1165–1240).",
+    "tp": [
+      5,
+      8
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "r",
+        5,
+        6
+      ],
+      "8": [
+        "r",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Zeb-un-Nissa",
+    "d": "Mughal princess and Persian Sufi poet, also known as Makhfi (17th century).",
+    "tp": [
+      8
+    ],
+    "o": [],
+    "loc": {
+      "8": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Kabir",
+    "d": "Indian poet-saint (15th century) who sang of God everywhere.",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "r",
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Ali",
+    "d": "Ali ibn Abi Talib, cousin and son-in-law of the Prophet, revered in Sufi lineages.",
+    "tp": [],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Classical Sufi masters & poets",
+    "t": "Siddik",
+    "d": "Abu Bakr al-Siddiq, Companion of the Prophet and the first caliph.",
+    "tp": [],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Abraham",
+    "d": "Prophet, honored in Hazrat Inayat Khan’s prayer Salat.",
+    "tp": [
+      8,
+      12
+    ],
+    "o": [
+      "Introduction",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "8": [
+        "x",
+        13,
+        14
+      ],
+      "12": [
+        "x",
+        39,
+        40
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Moses",
+    "d": "Prophet, honored in Salat.",
+    "tp": [
+      2,
+      12,
+      13
+    ],
+    "o": [
+      "Introduction",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        25,
+        26
+      ],
+      "12": [
+        "x",
+        39,
+        40
+      ],
+      "13": [
+        "x",
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Solomon",
+    "d": "Prophet-king, honored in Salat.",
+    "tp": [],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Zarathustra",
+    "d": "Zoroaster; prophet of ancient Persia, honored in Salat.",
+    "tp": [
+      4,
+      9,
+      12
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "4": [
+        "x",
+        6,
+        7
+      ],
+      "9": [
+        "x",
+        9,
+        10
+      ],
+      "12": [
+        "x",
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Rama",
+    "d": "Avatar of the Ramayana, honored in Salat.",
+    "tp": [
+      9
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "9": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Krishna",
+    "d": "Avatar and teacher of the Bhagavad Gita, honored in Salat.",
+    "tp": [
+      9,
+      10,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "9": [
+        "x",
+        7,
+        8
+      ],
+      "10": [
+        "x",
+        11,
+        12
+      ],
+      "14": [
+        "x",
+        18,
+        19
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Buddha",
+    "d": "Gautama, the Awakened One, honored in Salat.",
+    "tp": [
+      5,
+      9,
+      10,
+      12,
+      14
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "5": [
+        "p",
+        3,
+        4
+      ],
+      "9": [
+        "x",
+        7,
+        8
+      ],
+      "10": [
+        "r",
+        2,
+        3
+      ],
+      "12": [
+        "x",
+        8,
+        9
+      ],
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Jesus Christ",
+    "d": "Teacher and messenger, honored in Salat.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        22,
+        23
+      ],
+      "2": [
+        "x",
+        25,
+        26
+      ],
+      "3": [
+        "x",
+        24,
+        25
+      ],
+      "4": [
+        "r",
+        3,
+        4
+      ],
+      "5": [
+        "x",
+        14,
+        15
+      ],
+      "6": [
+        "x",
+        4,
+        5
+      ],
+      "7": [
+        "x",
+        9,
+        10
+      ],
+      "9": [
+        "x",
+        9,
+        10
+      ],
+      "10": [
+        "x",
+        3,
+        4
+      ],
+      "12": [
+        "x",
+        1,
+        2
+      ],
+      "13": [
+        "x",
+        5,
+        6
+      ],
+      "14": [
+        "x",
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "Prophet Mohammed",
+    "d": "Messenger of Islam, honored in Salat.",
+    "tp": [
+      1,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        11,
+        12
+      ],
+      "4": [
+        "x",
+        19,
+        20
+      ],
+      "5": [
+        "r",
+        2,
+        3
+      ],
+      "7": [
+        "x",
+        0,
+        1
+      ],
+      "8": [
+        "p",
+        4,
+        5
+      ],
+      "9": [
+        "x",
+        5,
+        6
+      ],
+      "10": [
+        "x",
+        2,
+        3
+      ],
+      "11": [
+        "x",
+        1,
+        2
+      ],
+      "12": [
+        "x",
+        27,
+        28
+      ],
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "c": "Prophets & world teachers",
+    "t": "St. Paul",
+    "d": "Apostle and early Christian teacher.",
+    "tp": [
+      4,
+      5
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "x",
+        9,
+        10
+      ],
+      "5": [
+        "x",
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "c": "Other teachers & mystics",
+    "t": "Sankaracharya",
+    "d": "Adi Shankara, Indian teacher of Advaita Vedanta (8th century).",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "x",
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "c": "Other teachers & mystics",
+    "t": "Swami (Papa) Ramdas",
+    "d": "Indian saint (1884–1963), named among the teachers of Murshid SAM.",
+    "tp": [
+      8,
+      10
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "8": [
+        "x",
+        3,
+        4
+      ],
+      "10": [
+        "x",
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "c": "Other teachers & mystics",
+    "t": "Roshi Nyogen Senzaki",
+    "d": "Zen teacher in America (1876–1958), a teacher of Murshid SAM.",
+    "tp": [
+      2,
+      4,
+      5
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "2": [
+        "p",
+        5,
+        6
+      ],
+      "4": [
+        "p",
+        6,
+        7
+      ],
+      "5": [
+        "x",
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "c": "Other teachers & mystics",
+    "t": "Roshi Sokei-an Sasaki",
+    "d": "Zen teacher in New York (1882–1945), a teacher of Murshid SAM.",
+    "tp": [],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "c": "Other teachers & mystics",
+    "t": "Plato",
+    "d": "Philosopher and mystic of ancient Greece.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        16,
+        17
+      ]
+    }
+  }
+]

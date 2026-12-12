@@ -1,0 +1,5991 @@
+[
+  {
+    "t": "Adab",
+    "l": "Arabic",
+    "d": "Courtesy; refined spiritual etiquette and respect toward God, guide, and others.",
+    "tp": [
+      12
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "12": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Advaita",
+    "l": "Sanskrit",
+    "d": "Non-duality; the teaching that reality is ultimately one.",
+    "tp": [
+      1,
+      6
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        29,
+        30
+      ],
+      "6": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Al-Afuw",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Pardoner",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        9,
+        9
+      ]
+    }
+  },
+  {
+    "t": "Al-Ahad",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The One, the Absolutely Unique",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Akasha",
+    "l": "Sanskrit",
+    "d": "Space, ether; the subtle element that accommodates all things.",
+    "tp": [
+      9
+    ],
+    "o": [],
+    "loc": {
+      "9": [
+        "x",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Al-Akhir",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Last",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Akhlaq Allah",
+    "l": "Arabic",
+    "d": "Character; Akhlaq Allah is acting in the manner of God, embodying divine qualities.",
+    "tp": [
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "x",
+        4,
+        5
+      ],
+      "9": [
+        "x",
+        5,
+        6
+      ],
+      "10": [
+        "r",
+        1,
+        2
+      ],
+      "11": [
+        "p",
+        4,
+        5
+      ],
+      "12": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Alhamdulillah",
+    "l": "Arabic",
+    "d": "“Praise be to God.”",
+    "tp": [
+      8,
+      10,
+      12,
+      14
+    ],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {
+      "8": [
+        "p",
+        5,
+        6
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "12": [
+        "x",
+        39,
+        40
+      ],
+      "14": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Alif",
+    "l": "Arabic",
+    "d": "First letter of the Arabic alphabet, a single upright stroke symbolizing the One.",
+    "tp": [
+      1,
+      6
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        23,
+        24
+      ],
+      "6": [
+        "r",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Al-Alim",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The All-Knowing",
+    "tp": [
+      5,
+      11,
+      12
+    ],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {
+      "5": [
+        "p",
+        5,
+        6
+      ],
+      "11": [
+        "p",
+        3,
+        4
+      ],
+      "12": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Allah",
+    "l": "Arabic",
+    "d": "God; the all-comprehensive divine Name that includes every quality.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "p",
+        0,
+        1
+      ],
+      "2": [
+        "p",
+        0,
+        1
+      ],
+      "3": [
+        "p",
+        2,
+        3
+      ],
+      "4": [
+        "x",
+        19,
+        20
+      ],
+      "5": [
+        "p",
+        8,
+        9
+      ],
+      "6": [
+        "p",
+        1,
+        2
+      ],
+      "7": [
+        "p",
+        4,
+        5
+      ],
+      "8": [
+        "p",
+        2,
+        3
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "11": [
+        "p",
+        0,
+        1
+      ],
+      "12": [
+        "p",
+        3,
+        4
+      ],
+      "13": [
+        "p",
+        4,
+        5
+      ],
+      "14": [
+        "p",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "t": "Allahu Akbar",
+    "l": "Arabic",
+    "d": "“God is Ever-Greater.”",
+    "tp": [
+      1,
+      2,
+      8,
+      12,
+      13
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "r",
+        8,
+        9
+      ],
+      "2": [
+        "p",
+        3,
+        4
+      ],
+      "8": [
+        "p",
+        2,
+        3
+      ],
+      "12": [
+        "x",
+        31,
+        32
+      ],
+      "13": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Amaliyat",
+    "l": "Arabic/Persian",
+    "d": "Applied practices; spiritual work carried into action.",
+    "tp": [
+      3
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "t": "Arsh",
+    "l": "Arabic",
+    "d": "The divine Throne; in Sufi teaching, the heart as the seat of God.",
+    "tp": [
+      1,
+      2,
+      4
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        5,
+        6
+      ],
+      "2": [
+        "x",
+        9,
+        10
+      ],
+      "4": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Asma ul-Husna",
+    "l": "Arabic",
+    "d": "The Most Beautiful Names of God, traditionally numbered ninety-nine.",
+    "tp": [],
+    "o": [
+      "Introduction",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Astaghfirullah",
+    "l": "Arabic",
+    "d": "“I seek forgiveness from God.”",
+    "tp": [
+      2,
+      10
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        7,
+        8
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Atma",
+    "l": "Sanskrit",
+    "d": "The soul; the innermost Self.",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "x",
+        21,
+        22
+      ]
+    }
+  },
+  {
+    "t": "Al-Awwal",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The First",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Azan",
+    "l": "Arabic",
+    "d": "The call to prayer.",
+    "tp": [
+      11
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "x",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "t": "Al-Azim",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Magnificent",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Al-Aziz",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Mighty, the Precious",
+    "tp": [
+      10,
+      12,
+      13
+    ],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "12": [
+        "p",
+        4,
+        5
+      ],
+      "13": [
+        "p",
+        9,
+        9
+      ]
+    }
+  },
+  {
+    "t": "Al-Ba’ith",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Quickener, the Raiser",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "p",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Baqa",
+    "l": "Arabic",
+    "d": "Subsistence; abiding in God after the limited self’s passage through fana.",
+    "tp": [
+      6,
+      11,
+      13,
+      14
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "6": [
+        "p",
+        3,
+        4
+      ],
+      "11": [
+        "r",
+        2,
+        3
+      ],
+      "13": [
+        "p",
+        7,
+        7
+      ],
+      "14": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Al-Baqi",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Ever-Enduring",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "p",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Barakat",
+    "l": "Arabic",
+    "d": "Blessing; the grace and magnetism that flow through teacher, lineage, and practice.",
+    "tp": [
+      1,
+      3,
+      4,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "3": [
+        "x",
+        20,
+        21
+      ],
+      "4": [
+        "x",
+        26,
+        27
+      ],
+      "14": [
+        "x",
+        25,
+        26
+      ]
+    }
+  },
+  {
+    "t": "Al-Basit",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Expander",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Bast and Qabd",
+    "l": "Arabic",
+    "d": "Expansion and contraction: the opening and closing of the heart in spiritual life.",
+    "tp": [
+      5,
+      6,
+      13
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "p",
+        0,
+        1
+      ],
+      "6": [
+        "x",
+        1,
+        2
+      ],
+      "13": [
+        "x",
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "t": "Batin",
+    "l": "Arabic",
+    "d": "The Inward, the Hidden (Ya Batin, a Divine Name); the inner dimension of things.",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Bayat",
+    "l": "Arabic",
+    "d": "Initiation; the pledge that joins mureed and guide.",
+    "tp": [
+      2,
+      4,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Residing Together"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "4": [
+        "x",
+        28,
+        29
+      ],
+      "12": [
+        "x",
+        15,
+        16
+      ],
+      "13": [
+        "x",
+        4,
+        5
+      ],
+      "14": [
+        "x",
+        25,
+        26
+      ]
+    }
+  },
+  {
+    "t": "Bhakti",
+    "l": "Sanskrit",
+    "d": "Devotion; love directed toward the Divine.",
+    "tp": [
+      3,
+      9,
+      10,
+      12
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        21,
+        22
+      ],
+      "9": [
+        "x",
+        4,
+        5
+      ],
+      "10": [
+        "x",
+        14,
+        15
+      ],
+      "12": [
+        "x",
+        40,
+        41
+      ]
+    }
+  },
+  {
+    "t": "Bismillah",
+    "l": "Arabic",
+    "d": "“In the Name of God,” opening the phrase Bismillah ar-Rahman ar-Rahim.",
+    "tp": [
+      1,
+      2,
+      7
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        2,
+        3
+      ],
+      "2": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "p",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Bodhisattva",
+    "l": "Sanskrit",
+    "d": "One who seeks awakening for the sake of all beings.",
+    "tp": [
+      1,
+      2,
+      9,
+      10
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        8,
+        9
+      ],
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "9": [
+        "x",
+        7,
+        8
+      ],
+      "10": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Buzurgi",
+    "l": "Persian",
+    "d": "Venerability.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Cherag",
+    "l": "Persian",
+    "d": "Lamp; an ordained Sufi minister or chaplain.",
+    "tp": [],
+    "o": [
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Darood",
+    "l": "Persian",
+    "d": "A blessing practice; in Inayati practice, a sacred phrase carried on the rhythm of the breath.",
+    "tp": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "p",
+        2,
+        3
+      ],
+      "4": [
+        "p",
+        0,
+        1
+      ],
+      "5": [
+        "x",
+        14,
+        15
+      ],
+      "7": [
+        "p",
+        2,
+        3
+      ],
+      "8": [
+        "p",
+        1,
+        2
+      ],
+      "10": [
+        "x",
+        33,
+        34
+      ],
+      "13": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Ad-Darr",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The One who allows harm; paired with An-Nafi",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Dervish",
+    "l": "Persian",
+    "d": "A Sufi wayfarer who has turned from worldly attachment.",
+    "tp": [],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Dharma",
+    "l": "Sanskrit",
+    "d": "Truth, teaching; the way things truly are.",
+    "tp": [
+      1,
+      2,
+      3,
+      13,
+      14
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        8,
+        9
+      ],
+      "2": [
+        "x",
+        5,
+        6
+      ],
+      "3": [
+        "x",
+        5,
+        6
+      ],
+      "13": [
+        "x",
+        3,
+        4
+      ],
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Dhawq",
+    "l": "Arabic",
+    "d": "Taste; direct, experiential knowing of spiritual truth.",
+    "tp": [
+      3
+    ],
+    "o": [],
+    "loc": {
+      "3": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Dhul Jalali wal Ikram",
+    "l": "Arabic",
+    "n": 1,
+    "d": "Lord of Majesty and Generosity",
+    "tp": [
+      11
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Dhyana",
+    "l": "Sanskrit",
+    "d": "Meditation.",
+    "tp": [
+      1,
+      2,
+      6,
+      7,
+      10,
+      11,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        6,
+        7
+      ],
+      "2": [
+        "x",
+        21,
+        22
+      ],
+      "6": [
+        "x",
+        9,
+        10
+      ],
+      "7": [
+        "x",
+        6,
+        7
+      ],
+      "10": [
+        "x",
+        22,
+        23
+      ],
+      "11": [
+        "x",
+        28,
+        29
+      ],
+      "14": [
+        "x",
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "t": "Dilazari",
+    "l": "Persian",
+    "d": "Sympathy.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Dvaita",
+    "l": "Sanskrit",
+    "d": "Duality; the view that God and soul are distinct.",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        29,
+        30
+      ]
+    }
+  },
+  {
+    "t": "Enkessar",
+    "l": "Persian",
+    "d": "Humility; selflessness.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Fana",
+    "l": "Arabic",
+    "d": "Effacement; the passage through the limited self in the Beloved, toward subsistence (Baqa) with the Divine Reality.",
+    "tp": [
+      2,
+      3,
+      4,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        28,
+        29
+      ],
+      "3": [
+        "x",
+        6,
+        7
+      ],
+      "4": [
+        "x",
+        30,
+        31
+      ],
+      "6": [
+        "p",
+        3,
+        4
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "10": [
+        "x",
+        3,
+        4
+      ],
+      "11": [
+        "x",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        41,
+        42
+      ],
+      "13": [
+        "p",
+        1,
+        2
+      ],
+      "14": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Fana-fi-Sheikh, fi-Rassoul, fi-Lillah",
+    "l": "Arabic",
+    "d": "The stages of effacement: in the guide, in the Messenger, and in God; with Baqa.",
+    "tp": [
+      3,
+      9,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        6,
+        7
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "12": [
+        "x",
+        41,
+        42
+      ],
+      "13": [
+        "p",
+        1,
+        2
+      ],
+      "14": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Faqir",
+    "l": "Arabic",
+    "d": "The poor one; a Sufi who lives in spiritual poverty, needing only God.",
+    "tp": [
+      1,
+      3,
+      7
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        8,
+        9
+      ],
+      "3": [
+        "x",
+        21,
+        22
+      ],
+      "7": [
+        "x",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Fatiha",
+    "l": "Arabic",
+    "d": "Al-Fatiha, “The Opening”: the first chapter of the Qur’an.",
+    "tp": [
+      5,
+      8
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "p",
+        5,
+        6
+      ],
+      "8": [
+        "x",
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "t": "Al-Fattah",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Opener",
+    "tp": [
+      5,
+      8
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "p",
+        5,
+        6
+      ],
+      "8": [
+        "x",
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "t": "Fikr",
+    "l": "Arabic",
+    "d": "Reflection; in Inayati practice, the silent repetition of a sacred phrase with the breath.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "p",
+        6,
+        7
+      ],
+      "2": [
+        "p",
+        3,
+        4
+      ],
+      "3": [
+        "p",
+        3,
+        4
+      ],
+      "4": [
+        "p",
+        2,
+        3
+      ],
+      "5": [
+        "p",
+        6,
+        7
+      ],
+      "6": [
+        "x",
+        4,
+        5
+      ],
+      "7": [
+        "p",
+        0,
+        1
+      ],
+      "8": [
+        "x",
+        4,
+        5
+      ],
+      "11": [
+        "p",
+        2,
+        3
+      ],
+      "12": [
+        "p",
+        0,
+        1
+      ],
+      "13": [
+        "p",
+        2,
+        3
+      ],
+      "14": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Firasah",
+    "l": "Arabic",
+    "d": "Intuitive discernment; seeing into what lies hidden.",
+    "tp": [],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Futuwwa",
+    "l": "Arabic",
+    "d": "Spiritual chivalry: generosity, honor, and selfless service.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        42,
+        43
+      ]
+    }
+  },
+  {
+    "t": "Gate Gate Paragate Parasamgate Bodhi Svaha",
+    "l": "Sanskrit",
+    "d": "“Gone, gone, gone beyond, gone altogether beyond, awakening, hail!”: the mantra of the Heart Sutra.",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Gatha, Githa, Gatheka, Sangatha, Sangitha",
+    "l": "Sanskrit/Hindi",
+    "d": "Names of Hazrat Inayat Khan’s teaching papers, from Sanskrit words for verse and song.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        2,
+        3
+      ],
+      "2": [
+        "x",
+        0,
+        1
+      ],
+      "3": [
+        "p",
+        0,
+        1
+      ],
+      "4": [
+        "x",
+        1,
+        2
+      ],
+      "5": [
+        "x",
+        2,
+        3
+      ],
+      "6": [
+        "x",
+        7,
+        8
+      ],
+      "7": [
+        "x",
+        0,
+        1
+      ],
+      "8": [
+        "x",
+        2,
+        3
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "10": [
+        "x",
+        0,
+        1
+      ],
+      "11": [
+        "x",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        11,
+        12
+      ],
+      "13": [
+        "x",
+        0,
+        1
+      ],
+      "14": [
+        "x",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Gayan, Vadan, Nirtan",
+    "l": "Hindi",
+    "d": "Song, Instrumental music, Dance: Hazrat Inayat Khan’s three books of sayings.",
+    "tp": [
+      1,
+      7,
+      8,
+      10,
+      11,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        24,
+        25
+      ],
+      "7": [
+        "x",
+        8,
+        9
+      ],
+      "8": [
+        "x",
+        8,
+        9
+      ],
+      "10": [
+        "x",
+        1,
+        2
+      ],
+      "11": [
+        "x",
+        0,
+        1
+      ],
+      "12": [
+        "x",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Gayatri",
+    "l": "Sanskrit",
+    "d": "A sacred Vedic prayer; Hazrat Inayat Khan used the name for his prayers Saum, Salat, and Khatum.",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "x",
+        34,
+        35
+      ]
+    }
+  },
+  {
+    "t": "Al-Ghafur",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The All-Forgiving",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        6,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Gheirat",
+    "l": "Arabic/Persian",
+    "d": "Honor; self-respecting pride.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Al-Hafiz",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Preserver, the Guardian",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Hahut",
+    "l": "Arabic",
+    "d": "God’s absolute mystery, beyond all understanding.",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "r",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Al-Hakam",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Judge, the Discerning",
+    "tp": [],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Al-Hakim",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Wise; also understood as the Healer",
+    "tp": [],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Hal",
+    "l": "Arabic",
+    "d": "A passing spiritual state, given by grace (plural ahwal); the complement of maqam.",
+    "tp": [
+      10,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "10": [
+        "x",
+        16,
+        17
+      ],
+      "13": [
+        "x",
+        16,
+        17
+      ],
+      "14": [
+        "r",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Al-Halim",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Forbearing",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        9,
+        9
+      ]
+    }
+  },
+  {
+    "t": "Al-Hamid",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Praiseworthy",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        14,
+        14
+      ]
+    }
+  },
+  {
+    "t": "Haqq",
+    "l": "Arabic",
+    "d": "The Truth, the Real (Ya Haqq, a Divine Name).",
+    "tp": [
+      8,
+      10,
+      11,
+      14
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "8": [
+        "p",
+        2,
+        3
+      ],
+      "10": [
+        "p",
+        1,
+        2
+      ],
+      "11": [
+        "p",
+        5,
+        6
+      ],
+      "14": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Al-Hasib",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Reckoner",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        4,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Haya",
+    "l": "Arabic",
+    "d": "Modesty.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Al-Hayy",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Ever-Living",
+    "tp": [
+      8,
+      10,
+      13,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "8": [
+        "p",
+        2,
+        3
+      ],
+      "10": [
+        "p",
+        1,
+        2
+      ],
+      "13": [
+        "p",
+        7,
+        7
+      ],
+      "14": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Hikmah",
+    "l": "Arabic",
+    "d": "Wisdom.",
+    "tp": [
+      11
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Hridaya",
+    "l": "Sanskrit",
+    "d": "Heart; as in the Prajna Paramita Hridaya, the Heart Sutra.",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ]
+    }
+  },
+  {
+    "t": "Hu",
+    "l": "Arabic",
+    "d": "The divine pronoun; the essence beyond every attribute, including gender.",
+    "tp": [
+      1,
+      4,
+      6,
+      8,
+      11,
+      13
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        1,
+        2
+      ],
+      "4": [
+        "p",
+        2,
+        3
+      ],
+      "6": [
+        "p",
+        1,
+        2
+      ],
+      "8": [
+        "p",
+        6,
+        7
+      ],
+      "11": [
+        "p",
+        5,
+        6
+      ],
+      "13": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Ikhlas",
+    "l": "Arabic",
+    "d": "Sincerity; Surah al-Ikhlas (Qur’an 112), the chapter of Unity.",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Ilah",
+    "l": "Arabic",
+    "d": "God, deity; the One the heart adores and worships, as in La ilaha illa’llah.",
+    "tp": [
+      1,
+      2
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Ilm",
+    "l": "Arabic",
+    "d": "Knowledge; ilmi adab is the manner of respect.",
+    "tp": [
+      10,
+      12,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "x",
+        13,
+        14
+      ],
+      "12": [
+        "x",
+        26,
+        27
+      ],
+      "14": [
+        "x",
+        23,
+        24
+      ]
+    }
+  },
+  {
+    "t": "Iman",
+    "l": "Arabic",
+    "d": "Faith, belief; the material describes stages from mass-belief to belief in realization.",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "x",
+        31,
+        32
+      ]
+    }
+  },
+  {
+    "t": "Insan-i-Kamil",
+    "l": "Arabic/Persian",
+    "d": "The perfect, fully realized human being.",
+    "tp": [
+      9
+    ],
+    "o": [],
+    "loc": {
+      "9": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Insha’Allah",
+    "l": "Arabic",
+    "d": "“If God wills.”",
+    "tp": [],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Irfan",
+    "l": "Arabic/Persian",
+    "d": "Gnosis; knowledge by direct realization.",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Ishq",
+    "l": "Arabic/Persian",
+    "d": "Ardent, all-consuming love; “inverse nostalgia.” Ishq Allah Mahbood Lillah: God is Love, Lover, and Beloved.",
+    "tp": [
+      1,
+      2,
+      5,
+      8,
+      10,
+      12,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        6,
+        7
+      ],
+      "2": [
+        "p",
+        4,
+        5
+      ],
+      "5": [
+        "x",
+        0,
+        1
+      ],
+      "8": [
+        "x",
+        11,
+        12
+      ],
+      "10": [
+        "x",
+        13,
+        14
+      ],
+      "12": [
+        "x",
+        4,
+        5
+      ],
+      "14": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Jabarut",
+    "l": "Arabic",
+    "d": "The realm of divine power, where God’s qualities (the Names) are alive.",
+    "tp": [
+      6,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "r",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "t": "Al-Jabbar",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Compeller, the Restorer",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Al-Jami",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Gatherer",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Jamiat Khas",
+    "l": "Arabic/Persian",
+    "d": "“Special assembly”: the senior circle that candidates using this resource are preparing to join.",
+    "tp": [],
+    "o": [
+      "Welcome",
+      "Introduction",
+      "Self-Assessment",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Jnana",
+    "l": "Sanskrit",
+    "d": "Knowledge, wisdom.",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "x",
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "t": "Al-Kabir",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Great",
+    "tp": [
+      11,
+      13
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "p",
+        1,
+        2
+      ],
+      "13": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Al-Kafi",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Sufficient, the Remedy",
+    "tp": [
+      7,
+      8
+    ],
+    "o": [],
+    "loc": {
+      "7": [
+        "p",
+        5,
+        6
+      ],
+      "8": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Kalama",
+    "l": "Arabic",
+    "d": "The Word; the declaration La ilaha illa’llah.",
+    "tp": [
+      6,
+      12
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "6": [
+        "x",
+        13,
+        14
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "t": "Kam Sukhun",
+    "l": "Persian",
+    "d": "Sparing of words.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Karuna",
+    "l": "Sanskrit",
+    "d": "Compassion.",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "x",
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "t": "Kasab",
+    "l": "Arabic",
+    "d": "An Inayati breath practice, done before Shagal, to clear the channels of breath.",
+    "tp": [
+      14
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "14": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Kashf",
+    "l": "Arabic",
+    "d": "Unveiling; spiritual insight.",
+    "tp": [
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "5": [
+        "x",
+        11,
+        12
+      ],
+      "7": [
+        "x",
+        0,
+        1
+      ],
+      "9": [
+        "x",
+        2,
+        3
+      ],
+      "10": [
+        "x",
+        18,
+        19
+      ],
+      "11": [
+        "x",
+        7,
+        8
+      ],
+      "12": [
+        "x",
+        23,
+        24
+      ],
+      "13": [
+        "x",
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "t": "Al-Khabir",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The All-Aware",
+    "tp": [
+      10,
+      11
+    ],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {
+      "10": [
+        "p",
+        12,
+        12
+      ],
+      "11": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Khalif",
+    "l": "Arabic",
+    "d": "Representative; a teaching title in the Ruhaniat.",
+    "tp": [],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Khatir",
+    "l": "Arabic/Persian",
+    "d": "Consideration.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Khatum",
+    "l": "Arabic",
+    "d": "“The Seal”: Hazrat Inayat Khan’s prayer “O Thou, Who art the Perfection of Love, Harmony, and Beauty.”",
+    "tp": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      12
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        6,
+        7
+      ],
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "3": [
+        "x",
+        17,
+        18
+      ],
+      "5": [
+        "p",
+        0,
+        1
+      ],
+      "10": [
+        "x",
+        25,
+        26
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "t": "Khilvat",
+    "l": "Arabic/Persian",
+    "d": "Seclusion; spiritual retreat.",
+    "tp": [
+      1,
+      10,
+      14
+    ],
+    "o": [
+      "Welcome",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        9,
+        10
+      ],
+      "10": [
+        "p",
+        15,
+        15
+      ],
+      "14": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Khulk",
+    "l": "Arabic",
+    "d": "Graciousness.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Kibria",
+    "l": "Arabic",
+    "d": "Divine glory and majesty; the perfection of personality.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        27,
+        28
+      ]
+    }
+  },
+  {
+    "t": "Kotah Kalam",
+    "l": "Persian",
+    "d": "Moderation in speech.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Ksanti",
+    "l": "Sanskrit",
+    "d": "Patience, forbearance; one of the paramitas.",
+    "tp": [],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "La ilaha illa’llah",
+    "l": "Arabic",
+    "d": "“There is no god but God”: the central phrase of Zikr.",
+    "tp": [
+      1,
+      2,
+      6,
+      7,
+      13
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "p",
+        6,
+        7
+      ],
+      "2": [
+        "p",
+        4,
+        5
+      ],
+      "6": [
+        "p",
+        2,
+        3
+      ],
+      "7": [
+        "x",
+        1,
+        2
+      ],
+      "13": [
+        "p",
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Lahut",
+    "l": "Arabic",
+    "d": "The realm of the Divine as we can know and relate to it.",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "r",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Lata’if",
+    "l": "Arabic",
+    "d": "Subtle centers of perception within the body.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Al-Latif",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Subtle, the Gentle",
+    "tp": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "o": [
+      "Guidance"
+    ],
+    "loc": {
+      "10": [
+        "p",
+        11,
+        11
+      ],
+      "11": [
+        "p",
+        4,
+        5
+      ],
+      "12": [
+        "p",
+        3,
+        4
+      ],
+      "13": [
+        "p",
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "t": "Lutf",
+    "l": "Arabic",
+    "d": "Grace; gentle kindness and divine favor, given rather than earned. Related to Al-Latif, the Subtle.",
+    "tp": [],
+    "o": [
+      "Mandala key"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Ma’arifa",
+    "l": "Arabic",
+    "d": "Gnosis; realized knowledge of God.",
+    "tp": [],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Mahayana",
+    "l": "Sanskrit",
+    "d": "The “Great Vehicle” of Buddhism, centered on the bodhisattva ideal.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        35,
+        36
+      ]
+    }
+  },
+  {
+    "t": "Malakut",
+    "l": "Arabic",
+    "d": "The world of mind and imagery; the angelic realm.",
+    "tp": [
+      3,
+      5,
+      6,
+      12,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "3": [
+        "x",
+        25,
+        26
+      ],
+      "5": [
+        "x",
+        11,
+        12
+      ],
+      "6": [
+        "r",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        16,
+        17
+      ],
+      "14": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Al-Malik",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Sovereign",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Al-Mani",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Protector against harm",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Mantra",
+    "l": "Sanskrit",
+    "d": "A sacred sound formula repeated in practice.",
+    "tp": [
+      3,
+      4,
+      6,
+      8,
+      12
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        2,
+        3
+      ],
+      "4": [
+        "x",
+        28,
+        29
+      ],
+      "6": [
+        "p",
+        0,
+        1
+      ],
+      "8": [
+        "p",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "t": "Maqam",
+    "l": "Arabic",
+    "d": "A station on the path, reached through effort and abiding; the complement of a hal (state).",
+    "tp": [
+      5,
+      9,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "5": [
+        "x",
+        11,
+        12
+      ],
+      "9": [
+        "x",
+        3,
+        4
+      ],
+      "13": [
+        "x",
+        16,
+        17
+      ],
+      "14": [
+        "r",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Masnavi",
+    "l": "Persian",
+    "d": "Rumi’s great spiritual poem.",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Matanat",
+    "l": "Arabic",
+    "d": "Seriousness.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Motubah",
+    "l": "Arabic",
+    "d": "Self-respect; keeping one’s word.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Al-Muhaimin",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Guardian, the Overseer",
+    "tp": [
+      6,
+      11,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        5,
+        6
+      ],
+      "11": [
+        "p",
+        2,
+        3
+      ],
+      "14": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Muhasabah",
+    "l": "Arabic",
+    "d": "Self-examination; taking account of oneself.",
+    "tp": [
+      10,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Welcome",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "12": [
+        "p",
+        0,
+        1
+      ],
+      "13": [
+        "r",
+        3,
+        4
+      ],
+      "14": [
+        "x",
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "t": "Mujahida",
+    "l": "Arabic",
+    "d": "Striving; the effort against the lower self, the “Greater Jihad.”",
+    "tp": [
+      10,
+      13,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "r",
+        0,
+        1
+      ],
+      "13": [
+        "p",
+        0,
+        1
+      ],
+      "14": [
+        "r",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Al-Mujib",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Answerer of Prayers",
+    "tp": [
+      5
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Mukti",
+    "l": "Sanskrit",
+    "d": "Liberation.",
+    "tp": [
+      13,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "x",
+        1,
+        2
+      ],
+      "14": [
+        "x",
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "t": "Al-Mu’min",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Giver of Faith and Security",
+    "tp": [
+      11
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Al-Mumit",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Giver of Death",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        7,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Al-Muqit",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Nourisher, the Sustainer",
+    "tp": [
+      4,
+      6
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "p",
+        3,
+        4
+      ],
+      "6": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Muraqabah",
+    "l": "Arabic",
+    "d": "Watchfulness; concentration and meditation.",
+    "tp": [
+      1,
+      3,
+      7,
+      8,
+      11
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        28,
+        29
+      ],
+      "3": [
+        "p",
+        3,
+        4
+      ],
+      "7": [
+        "x",
+        5,
+        6
+      ],
+      "8": [
+        "x",
+        21,
+        22
+      ],
+      "11": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Mureed",
+    "l": "Arabic",
+    "d": "Disciple; literally, one who desires (the path).",
+    "tp": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        0,
+        1
+      ],
+      "2": [
+        "x",
+        28,
+        29
+      ],
+      "6": [
+        "x",
+        9,
+        10
+      ],
+      "7": [
+        "x",
+        10,
+        11
+      ],
+      "8": [
+        "x",
+        5,
+        6
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "10": [
+        "p",
+        0,
+        1
+      ],
+      "12": [
+        "x",
+        40,
+        41
+      ],
+      "13": [
+        "p",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Murshid, Murshida",
+    "l": "Arabic",
+    "d": "Senior spiritual guide and lineage holder (Murshids’ Circle).",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        0,
+        1
+      ],
+      "2": [
+        "p",
+        4,
+        5
+      ],
+      "3": [
+        "p",
+        2,
+        3
+      ],
+      "4": [
+        "r",
+        0,
+        1
+      ],
+      "5": [
+        "r",
+        4,
+        5
+      ],
+      "6": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "r",
+        0,
+        1
+      ],
+      "8": [
+        "p",
+        4,
+        5
+      ],
+      "9": [
+        "p",
+        0,
+        1
+      ],
+      "10": [
+        "p",
+        2,
+        3
+      ],
+      "11": [
+        "r",
+        1,
+        2
+      ],
+      "12": [
+        "r",
+        3,
+        4
+      ],
+      "13": [
+        "p",
+        1,
+        2
+      ],
+      "14": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Mushahida",
+    "l": "Arabic",
+    "d": "Witnessing; contemplation of the Divine in all things.",
+    "tp": [
+      3,
+      10,
+      11,
+      12
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        6,
+        7
+      ],
+      "11": [
+        "p",
+        0,
+        1
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "t": "Al-Mutakabbir",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Supreme in Greatness",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Al-Mu’ti",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Giver",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Mutu qabla an tamutu",
+    "l": "Arabic",
+    "d": "“Die before you die.”",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        7,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Nafas",
+    "l": "Arabic/Persian",
+    "d": "Breath; the life-current that carries remembrance and attunement.",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {}
+  },
+  {
+    "t": "An-Nafi",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Beneficial",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Nafs",
+    "l": "Arabic",
+    "d": "The self or ego; also breath. Its refinement is the work of the path.",
+    "tp": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        1,
+        2
+      ],
+      "3": [
+        "x",
+        11,
+        12
+      ],
+      "4": [
+        "x",
+        21,
+        22
+      ],
+      "5": [
+        "r",
+        1,
+        2
+      ],
+      "6": [
+        "r",
+        1,
+        2
+      ],
+      "8": [
+        "x",
+        2,
+        3
+      ],
+      "10": [
+        "p",
+        0,
+        1
+      ],
+      "12": [
+        "x",
+        16,
+        17
+      ],
+      "13": [
+        "p",
+        0,
+        1
+      ],
+      "14": [
+        "x",
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "t": "Namaz",
+    "l": "Persian",
+    "d": "Ritual prayer (Arabic Salat), with its postures and movements.",
+    "tp": [
+      5,
+      7,
+      8
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "5": [
+        "r",
+        9,
+        10
+      ],
+      "7": [
+        "x",
+        14,
+        15
+      ],
+      "8": [
+        "x",
+        15,
+        16
+      ]
+    }
+  },
+  {
+    "t": "Nasut",
+    "l": "Arabic",
+    "d": "The physical world we live in.",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "r",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Nayaz",
+    "l": "Persian",
+    "d": "Supplication; Hazrat Inayat Khan’s prayer “Beloved Lord, Almighty God.”",
+    "tp": [
+      4,
+      5
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "4": [
+        "x",
+        28,
+        29
+      ],
+      "5": [
+        "p",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Nufsaniat",
+    "l": "Arabic/Persian",
+    "d": "Life governed by the ego; selfishness.",
+    "tp": [
+      1,
+      9
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "9": [
+        "x",
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "t": "Nur",
+    "l": "Arabic",
+    "d": "Light. Nur-i-Muhammad is the primordial Light of Muhammad.",
+    "tp": [
+      1,
+      5,
+      8,
+      9
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        11,
+        12
+      ],
+      "5": [
+        "p",
+        5,
+        6
+      ],
+      "8": [
+        "p",
+        6,
+        7
+      ],
+      "9": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Om Tat Sat",
+    "l": "Sanskrit",
+    "d": "“Om, That, Truth”: a Vedic affirmation of the Absolute.",
+    "tp": [
+      1,
+      2
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        29,
+        30
+      ],
+      "2": [
+        "x",
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "t": "Paramita",
+    "l": "Sanskrit",
+    "d": "Perfection; the transcendent virtues, such as giving (dana), purity (sila), and patience (ksanti).",
+    "tp": [
+      1,
+      5,
+      13
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "5": [
+        "p",
+        3,
+        4
+      ],
+      "13": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Pas-i-Anfas",
+    "l": "Persian",
+    "d": "Watching the breaths: continuous awareness of the breath.",
+    "tp": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "4": [
+        "x",
+        3,
+        4
+      ],
+      "7": [
+        "x",
+        2,
+        3
+      ],
+      "8": [
+        "x",
+        8,
+        9
+      ],
+      "10": [
+        "x",
+        33,
+        34
+      ]
+    }
+  },
+  {
+    "t": "Pir, Pir-o-Murshid",
+    "l": "Persian",
+    "d": "Elder; spiritual master. Pir-o-Murshid: master and guide.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Welcome",
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        0,
+        1
+      ],
+      "2": [
+        "x",
+        7,
+        8
+      ],
+      "3": [
+        "p",
+        0,
+        1
+      ],
+      "4": [
+        "r",
+        0,
+        1
+      ],
+      "5": [
+        "r",
+        9,
+        10
+      ],
+      "6": [
+        "x",
+        2,
+        3
+      ],
+      "7": [
+        "x",
+        13,
+        14
+      ],
+      "8": [
+        "p",
+        0,
+        1
+      ],
+      "9": [
+        "x",
+        12,
+        13
+      ],
+      "10": [
+        "r",
+        2,
+        3
+      ],
+      "11": [
+        "r",
+        0,
+        1
+      ],
+      "12": [
+        "p",
+        1,
+        2
+      ],
+      "14": [
+        "x",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "t": "Prajna",
+    "l": "Sanskrit",
+    "d": "Transcendent wisdom.",
+    "tp": [
+      1,
+      5,
+      10,
+      13
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "5": [
+        "p",
+        3,
+        4
+      ],
+      "10": [
+        "x",
+        13,
+        14
+      ],
+      "13": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Prana",
+    "l": "Sanskrit",
+    "d": "Life-breath; vital energy.",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "r",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Pranayama",
+    "l": "Sanskrit",
+    "d": "Regulation of the breath.",
+    "tp": [],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Prema",
+    "l": "Sanskrit",
+    "d": "Divine love; Prema-Yoga, the path of ecstatic love.",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "x",
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "t": "Al-Qabid",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Contractor, the Withholder",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Al-Qarib",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Near",
+    "tp": [
+      5
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "r",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "t": "Al-Qawiyy",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Strong",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        7,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Al-Qayyum",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Self-Subsisting",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Al-Quddus",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Holy",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Qutub",
+    "l": "Arabic",
+    "d": "Pole, axis; the spiritual pole of an age.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Ar-Rahim",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Merciful",
+    "tp": [
+      2,
+      7,
+      10,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "p",
+        0,
+        1
+      ],
+      "10": [
+        "p",
+        10,
+        10
+      ],
+      "12": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Ar-Rahman",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Compassionate",
+    "tp": [
+      2,
+      7,
+      10
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "p",
+        0,
+        1
+      ],
+      "10": [
+        "p",
+        13,
+        13
+      ]
+    }
+  },
+  {
+    "t": "Ar-Raqib",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Watchful",
+    "tp": [
+      3,
+      6,
+      9,
+      10,
+      13
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "p",
+        3,
+        4
+      ],
+      "6": [
+        "p",
+        5,
+        6
+      ],
+      "9": [
+        "r",
+        2,
+        3
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "13": [
+        "r",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Rassoul",
+    "l": "Arabic",
+    "d": "Messenger, Prophet.",
+    "tp": [
+      2,
+      9,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "13": [
+        "x",
+        14,
+        15
+      ],
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Ar-Ra’uf",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Most Kind",
+    "tp": [
+      10,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        10,
+        10
+      ],
+      "12": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Riyazat",
+    "l": "Arabic/Persian",
+    "d": "Spiritual disciplines and practices.",
+    "tp": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        6,
+        7
+      ],
+      "4": [
+        "x",
+        1,
+        2
+      ],
+      "5": [
+        "x",
+        13,
+        14
+      ],
+      "6": [
+        "x",
+        5,
+        6
+      ],
+      "7": [
+        "x",
+        9,
+        10
+      ],
+      "8": [
+        "x",
+        4,
+        5
+      ],
+      "11": [
+        "x",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Ruh",
+    "l": "Arabic",
+    "d": "Spirit; soul.",
+    "tp": [
+      1,
+      4,
+      13
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        1,
+        2
+      ],
+      "4": [
+        "x",
+        21,
+        22
+      ],
+      "13": [
+        "p",
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "t": "Ruhaniat",
+    "l": "Arabic/Persian",
+    "d": "“Of the spirit”; the Sufi Ruhaniat International lineage.",
+    "tp": [
+      12
+    ],
+    "o": [
+      "Welcome",
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "12": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "As-Sabur",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Patient",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        9,
+        9
+      ]
+    }
+  },
+  {
+    "t": "Sadhana",
+    "l": "Sanskrit",
+    "d": "Spiritual practice; the path of attainment.",
+    "tp": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        1,
+        2
+      ],
+      "5": [
+        "x",
+        11,
+        12
+      ],
+      "6": [
+        "x",
+        7,
+        8
+      ],
+      "7": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Sajda",
+    "l": "Arabic",
+    "d": "Prostration, forehead to the ground.",
+    "tp": [
+      5
+    ],
+    "o": [],
+    "loc": {
+      "5": [
+        "p",
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "t": "Saki",
+    "l": "Persian",
+    "d": "Cupbearer; the one who pours the wine of the spirit (as in Bowl of Saki).",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      10,
+      12,
+      13,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        3,
+        4
+      ],
+      "2": [
+        "x",
+        10,
+        11
+      ],
+      "3": [
+        "x",
+        0,
+        1
+      ],
+      "4": [
+        "x",
+        0,
+        1
+      ],
+      "8": [
+        "x",
+        6,
+        7
+      ],
+      "10": [
+        "x",
+        17,
+        18
+      ],
+      "12": [
+        "x",
+        4,
+        5
+      ],
+      "13": [
+        "x",
+        18,
+        19
+      ],
+      "14": [
+        "x",
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "t": "As-Salam",
+    "l": "Arabic",
+    "n": 1,
+    "d": "Peace, the Source of Peace",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "p",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "t": "Salat",
+    "l": "Arabic",
+    "d": "Ritual prayer; also Hazrat Inayat Khan’s prayer “Most Gracious Lord, Master, Messiah.”",
+    "tp": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      12,
+      13
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        30,
+        31
+      ],
+      "3": [
+        "x",
+        21,
+        22
+      ],
+      "5": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "x",
+        4,
+        5
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ],
+      "13": [
+        "x",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "As-Samad",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Eternal, the Self-Sufficient",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Samadhi",
+    "l": "Sanskrit",
+    "d": "Meditative absorption.",
+    "tp": [
+      5,
+      14
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "5": [
+        "x",
+        13,
+        14
+      ],
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Samsara",
+    "l": "Sanskrit",
+    "d": "The cycle of birth and death; conditioned existence.",
+    "tp": [
+      1,
+      4,
+      9,
+      10
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "4": [
+        "x",
+        23,
+        24
+      ],
+      "9": [
+        "x",
+        12,
+        13
+      ],
+      "10": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Samskara",
+    "l": "Sanskrit",
+    "d": "Impressions that condition the mind.",
+    "tp": [
+      1,
+      10,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "12": [
+        "x",
+        35,
+        36
+      ]
+    }
+  },
+  {
+    "t": "Sangha",
+    "l": "Sanskrit",
+    "d": "Spiritual community.",
+    "tp": [],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Sattva, Rajas, Tamas",
+    "l": "Sanskrit",
+    "d": "The three qualities of nature: harmony, activity, and inertia.",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Saum",
+    "l": "Arabic",
+    "d": "Fasting; also Hazrat Inayat Khan’s prayer “Praise be to Thee, Most Supreme God.”",
+    "tp": [
+      2,
+      4,
+      5,
+      12
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "4": [
+        "x",
+        9,
+        10
+      ],
+      "5": [
+        "p",
+        0,
+        1
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "t": "Shafayat",
+    "l": "Arabic/Persian",
+    "d": "Healing; the Inayati healing activity.",
+    "tp": [
+      3
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "t": "Ash-Shafi",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Healer",
+    "tp": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "4": [
+        "p",
+        4,
+        5
+      ],
+      "5": [
+        "p",
+        2,
+        3
+      ],
+      "7": [
+        "p",
+        5,
+        6
+      ],
+      "8": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Shagal",
+    "l": "Arabic",
+    "d": "“Occupation”: closing the outer senses to hear the inner sound and see the inner light.",
+    "tp": [
+      14
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "14": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Shahada",
+    "l": "Arabic",
+    "d": "Testimony; bearing witness to divine Unity.",
+    "tp": [
+      11
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "11": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Ash-Shahid",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Witness",
+    "tp": [
+      4,
+      11
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "p",
+        3,
+        4
+      ],
+      "11": [
+        "p",
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "t": "Ash-Shakur",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Appreciative",
+    "tp": [
+      10
+    ],
+    "o": [],
+    "loc": {
+      "10": [
+        "p",
+        14,
+        14
+      ]
+    }
+  },
+  {
+    "t": "Sheikh",
+    "l": "Arabic",
+    "d": "Elder; teacher.",
+    "tp": [
+      1,
+      9,
+      10,
+      13,
+      14
+    ],
+    "o": [
+      "Guidance",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        1,
+        2
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "13": [
+        "x",
+        16,
+        17
+      ],
+      "14": [
+        "x",
+        25,
+        26
+      ]
+    }
+  },
+  {
+    "t": "Sifat",
+    "l": "Arabic",
+    "d": "The divine attributes.",
+    "tp": [
+      2,
+      7,
+      8,
+      9,
+      13
+    ],
+    "o": [
+      "Introduction"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "7": [
+        "x",
+        1,
+        2
+      ],
+      "8": [
+        "p",
+        6,
+        7
+      ],
+      "9": [
+        "x",
+        5,
+        6
+      ],
+      "13": [
+        "x",
+        17,
+        18
+      ]
+    }
+  },
+  {
+    "t": "Silsila",
+    "l": "Arabic",
+    "d": "The chain of spiritual transmission; lineage.",
+    "tp": [
+      9
+    ],
+    "o": [
+      "Welcome",
+      "Introduction",
+      "Residing Together"
+    ],
+    "loc": {
+      "9": [
+        "x",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Sirr",
+    "l": "Arabic",
+    "d": "The secret; the innermost heart.",
+    "tp": [],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Subhan Allah",
+    "l": "Arabic",
+    "d": "“Glory be to God.”",
+    "tp": [
+      8,
+      10,
+      12
+    ],
+    "o": [],
+    "loc": {
+      "8": [
+        "p",
+        5,
+        6
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "12": [
+        "x",
+        39,
+        40
+      ]
+    }
+  },
+  {
+    "t": "Sufi",
+    "l": "Arabic",
+    "d": "One who walks the inner path of love, harmony, and beauty; from Arabic safa, purity, or suf, wool.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Welcome",
+      "Introduction",
+      "Guidance",
+      "Self-Assessment",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "p",
+        1,
+        2
+      ],
+      "2": [
+        "r",
+        10,
+        11
+      ],
+      "3": [
+        "x",
+        2,
+        3
+      ],
+      "4": [
+        "r",
+        0,
+        1
+      ],
+      "5": [
+        "r",
+        4,
+        5
+      ],
+      "6": [
+        "x",
+        2,
+        3
+      ],
+      "7": [
+        "r",
+        1,
+        2
+      ],
+      "8": [
+        "p",
+        3,
+        4
+      ],
+      "9": [
+        "x",
+        0,
+        1
+      ],
+      "10": [
+        "p",
+        4,
+        4
+      ],
+      "11": [
+        "p",
+        0,
+        1
+      ],
+      "12": [
+        "x",
+        3,
+        4
+      ],
+      "13": [
+        "x",
+        0,
+        1
+      ],
+      "14": [
+        "x",
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "t": "Suluk",
+    "l": "Arabic",
+    "d": "Wayfaring; right conduct on the spiritual path.",
+    "tp": [
+      1,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        30,
+        31
+      ],
+      "7": [
+        "x",
+        8,
+        9
+      ],
+      "9": [
+        "x",
+        7,
+        8
+      ],
+      "10": [
+        "x",
+        21,
+        22
+      ],
+      "12": [
+        "x",
+        26,
+        27
+      ],
+      "13": [
+        "x",
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "t": "Surah",
+    "l": "Arabic",
+    "d": "A chapter of the Qur’an.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "p",
+        3,
+        4
+      ],
+      "2": [
+        "r",
+        0,
+        1
+      ],
+      "3": [
+        "x",
+        24,
+        25
+      ],
+      "4": [
+        "x",
+        5,
+        6
+      ],
+      "5": [
+        "p",
+        4,
+        5
+      ],
+      "7": [
+        "x",
+        11,
+        12
+      ],
+      "8": [
+        "x",
+        2,
+        3
+      ],
+      "10": [
+        "p",
+        6,
+        6
+      ],
+      "13": [
+        "x",
+        13,
+        14
+      ]
+    }
+  },
+  {
+    "t": "Svaha",
+    "l": "Sanskrit",
+    "d": "“Hail”: a closing word of mantras.",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Taharat",
+    "l": "Arabic",
+    "d": "Purity; purification.",
+    "tp": [
+      2,
+      4,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment"
+    ],
+    "loc": {
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "4": [
+        "x",
+        19,
+        20
+      ],
+      "9": [
+        "x",
+        5,
+        6
+      ],
+      "10": [
+        "x",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        14,
+        15
+      ],
+      "13": [
+        "x",
+        17,
+        18
+      ],
+      "14": [
+        "x",
+        27,
+        28
+      ]
+    }
+  },
+  {
+    "t": "Tansih",
+    "l": "Arabic",
+    "d": "Incomparability; transcendence.",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Taqwa",
+    "l": "Arabic",
+    "d": "God-consciousness; reverent awareness.",
+    "tp": [
+      11
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Tariqa",
+    "l": "Arabic",
+    "d": "The path; a Sufi order.",
+    "tp": [
+      1,
+      6,
+      13
+    ],
+    "o": [
+      "Introduction",
+      "Ethics Agreements",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        9,
+        10
+      ],
+      "6": [
+        "x",
+        5,
+        6
+      ],
+      "13": [
+        "x",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Tasawwuf",
+    "l": "Arabic",
+    "d": "Sufism; also the commentary heading in Inayati papers.",
+    "tp": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "2": [
+        "x",
+        12,
+        13
+      ],
+      "3": [
+        "x",
+        1,
+        2
+      ],
+      "4": [
+        "x",
+        1,
+        2
+      ],
+      "5": [
+        "x",
+        0,
+        1
+      ],
+      "6": [
+        "x",
+        2,
+        3
+      ],
+      "7": [
+        "x",
+        2,
+        3
+      ],
+      "8": [
+        "x",
+        3,
+        4
+      ],
+      "9": [
+        "x",
+        2,
+        3
+      ],
+      "10": [
+        "x",
+        7,
+        8
+      ],
+      "11": [
+        "x",
+        4,
+        5
+      ],
+      "12": [
+        "x",
+        14,
+        15
+      ],
+      "13": [
+        "x",
+        0,
+        1
+      ],
+      "14": [
+        "r",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Tasawwuri",
+    "l": "Arabic",
+    "d": "Holding the image of the ideal; attunement to the guide and the ideal.",
+    "tp": [
+      3,
+      4,
+      9,
+      11,
+      13
+    ],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        21,
+        22
+      ],
+      "4": [
+        "x",
+        30,
+        31
+      ],
+      "9": [
+        "x",
+        1,
+        2
+      ],
+      "11": [
+        "x",
+        17,
+        18
+      ],
+      "13": [
+        "x",
+        16,
+        17
+      ]
+    }
+  },
+  {
+    "t": "Tasbih",
+    "l": "Arabic",
+    "d": "Similarity; immanence. Also prayer beads.",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Tat tvam asi",
+    "l": "Sanskrit",
+    "d": "“Thou art That.”",
+    "tp": [
+      2
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "x",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Tathagata",
+    "l": "Sanskrit",
+    "d": "“Thus-gone”: a title of the Buddha.",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Tawajjeh",
+    "l": "Arabic",
+    "d": "Turning toward; the transmission of attention from teacher to student.",
+    "tp": [
+      9
+    ],
+    "o": [],
+    "loc": {
+      "9": [
+        "x",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Tawazeh",
+    "l": "Arabic",
+    "d": "Hospitality; welcome.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Tawhid",
+    "l": "Arabic",
+    "d": "Divine Unity; Oneness.",
+    "tp": [
+      1,
+      8,
+      13
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "r",
+        4,
+        5
+      ],
+      "8": [
+        "p",
+        5,
+        6
+      ],
+      "13": [
+        "x",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Ta’wil",
+    "l": "Arabic",
+    "d": "Inner interpretation of scripture.",
+    "tp": [
+      11
+    ],
+    "o": [],
+    "loc": {
+      "11": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "At-Tawwab",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Ever-Returning, Acceptor of repentance",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Usus",
+    "l": "Arabic",
+    "d": "Foundations (singular asas); the grounding principles on which the path is built.",
+    "tp": [],
+    "o": [
+      "Mandala key"
+    ],
+    "loc": {}
+  },
+  {
+    "t": "Al-Wadud",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Loving",
+    "tp": [
+      13
+    ],
+    "o": [],
+    "loc": {
+      "13": [
+        "p",
+        6,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Wafah",
+    "l": "Arabic",
+    "d": "Fidelity, loyalty, constancy.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "x",
+        26,
+        27
+      ]
+    }
+  },
+  {
+    "t": "Wahdat",
+    "l": "Arabic",
+    "d": "Unity; the state in which God is conscious only of the divine Self.",
+    "tp": [
+      1
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "t": "Al-Wahid",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The One",
+    "tp": [
+      7
+    ],
+    "o": [],
+    "loc": {
+      "7": [
+        "p",
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "t": "Wajud",
+    "l": "Arabic",
+    "d": "Ecstatic finding; realizing one’s being in God.",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "x",
+        22,
+        23
+      ]
+    }
+  },
+  {
+    "t": "Al-Wakil",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Trustee",
+    "tp": [
+      6
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Al-Waliyy",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Protecting Friend",
+    "tp": [
+      6,
+      10
+    ],
+    "o": [],
+    "loc": {
+      "6": [
+        "p",
+        5,
+        6
+      ],
+      "10": [
+        "p",
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Al-Warith",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The Inheritor",
+    "tp": [
+      14
+    ],
+    "o": [],
+    "loc": {
+      "14": [
+        "p",
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "t": "Al-Wasi",
+    "l": "Arabic",
+    "n": 1,
+    "d": "The All-Encompassing",
+    "tp": [
+      2,
+      10,
+      11
+    ],
+    "o": [],
+    "loc": {
+      "2": [
+        "p",
+        6,
+        7
+      ],
+      "10": [
+        "p",
+        6,
+        6
+      ],
+      "11": [
+        "p",
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "t": "Wazifa",
+    "l": "Arabic",
+    "d": "Repetition of a Divine Name or phrase as practice (plural wazaif).",
+    "tp": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13
+    ],
+    "o": [
+      "Introduction",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "3": [
+        "r",
+        3,
+        4
+      ],
+      "4": [
+        "x",
+        28,
+        29
+      ],
+      "5": [
+        "p",
+        5,
+        6
+      ],
+      "6": [
+        "x",
+        16,
+        17
+      ],
+      "7": [
+        "p",
+        1,
+        2
+      ],
+      "8": [
+        "p",
+        0,
+        1
+      ],
+      "10": [
+        "p",
+        7,
+        7
+      ],
+      "11": [
+        "p",
+        1,
+        2
+      ],
+      "13": [
+        "p",
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "t": "Yaqin",
+    "l": "Arabic",
+    "d": "Certainty.",
+    "tp": [
+      12
+    ],
+    "o": [],
+    "loc": {
+      "12": [
+        "p",
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "t": "Yoga",
+    "l": "Sanskrit",
+    "d": "Union; disciplined spiritual practice.",
+    "tp": [
+      3,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "o": [
+      "Residing Together"
+    ],
+    "loc": {
+      "3": [
+        "x",
+        21,
+        22
+      ],
+      "6": [
+        "x",
+        3,
+        4
+      ],
+      "7": [
+        "x",
+        11,
+        12
+      ],
+      "8": [
+        "x",
+        13,
+        14
+      ],
+      "9": [
+        "x",
+        4,
+        5
+      ],
+      "10": [
+        "x",
+        14,
+        15
+      ],
+      "12": [
+        "x",
+        36,
+        37
+      ]
+    }
+  },
+  {
+    "t": "Zahir",
+    "l": "Arabic",
+    "d": "The Manifest, the Outward (Ya Zahir, a Divine Name).",
+    "tp": [
+      4
+    ],
+    "o": [],
+    "loc": {
+      "4": [
+        "p",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Zat",
+    "l": "Arabic",
+    "d": "The Divine Essence.",
+    "tp": [
+      1,
+      2,
+      8,
+      14
+    ],
+    "o": [],
+    "loc": {
+      "1": [
+        "x",
+        4,
+        5
+      ],
+      "2": [
+        "x",
+        34,
+        35
+      ],
+      "8": [
+        "p",
+        6,
+        7
+      ],
+      "14": [
+        "x",
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "t": "Zikr",
+    "l": "Arabic",
+    "d": "Remembrance of God through repeating sacred phrases.",
+    "tp": [
+      1,
+      3,
+      6,
+      7,
+      8,
+      12,
+      13,
+      14
+    ],
+    "o": [
+      "Guidance",
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {
+      "1": [
+        "x",
+        15,
+        16
+      ],
+      "3": [
+        "x",
+        2,
+        3
+      ],
+      "6": [
+        "p",
+        0,
+        1
+      ],
+      "7": [
+        "p",
+        1,
+        2
+      ],
+      "8": [
+        "x",
+        16,
+        17
+      ],
+      "12": [
+        "p",
+        0,
+        1
+      ],
+      "13": [
+        "p",
+        2,
+        3
+      ],
+      "14": [
+        "x",
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "t": "Ziraat",
+    "l": "Arabic/Persian",
+    "d": "Cultivation; the Inayati activity of nature and the earth.",
+    "tp": [],
+    "o": [
+      "Self-Assessment",
+      "Residing Together"
+    ],
+    "loc": {}
+  }
+]
